@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "KeyGuard (debug)",
+      "cargo": { "args": ["build", "--bin=keyguard"] },
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
